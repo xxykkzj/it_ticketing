@@ -1,0 +1,9 @@
+# Smoke job: proves the bundle can deploy and reach the workspace.
+resources:
+  jobs:
+    smoke:
+      name: it-ticketing smoke [${bundle.target}]
+      tasks:
+        - task_key: smoke
+          notebook_task:
+            notebook_path: ../src/notebooks/smoke.ipynb

@@ -1,0 +1,19 @@
+# Databricks bundle deployment output
+.bundle/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node (future app UI)
+node_modules/
+dist/
+
+# Secrets — never commit
+.env
+*.pem
+*.key
+
+# OS
+.DS_Store
